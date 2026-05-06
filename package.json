@@ -1,0 +1,21 @@
+{
+  "name": "one-to-one-matching-api",
+  "version": "1.0.0",
+  "description": "REST API nhẹ cho game Ghép cặp 1-1 (levels + điểm + bảng xếp hạng)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:levels": "node scripts/seedLevels.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongoose": "^8.8.0"
+  }
+}
